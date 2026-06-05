@@ -111,3 +111,9 @@ data:
 ## Fichiers
 
 - [`surveillance_station_recording.py`](surveillance_station_recording.py) — le script pyscript à déposer dans `config/pyscript/`
+
+---
+
+## 📄 Licence
+
+Cette configuration est partagée sous licence MIT. Libre à vous de l'adapter à votre installation.
